@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Редагувати трек</title>
+</head>
+<body>
+    <h2>Редагування треку</h2>
+    <form method="POST">
+        Назва треку: <input type="text" name="title" value="{{ track[1] }}" required><br><br>
+        Виконавець: <input type="text" name="artist" value="{{ track[2] }}" required><br><br>
+        Альбом: <input type="text" name="album" value="{{ track[3] }}"><br><br>
+        Рік: <input type="number" name="year" value="{{ track[4] }}"><br><br>
+        <button type="submit">Оновити</button>
+    </form>
+    <br>
+    <a href="/">Назад</a>
+</body>
+</html>

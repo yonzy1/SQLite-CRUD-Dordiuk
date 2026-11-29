@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Музична бібліотека</title>
+</head>
+<body>
+    <h2>Список треків</h2>
+    <a href="/add">+ Додати трек</a>
+    <br><br>
+    <table border="1" cellpadding="6">
+        <tr>
+            <th>ID</th>
+            <th>Назва треку</th>
+            <th>Виконавець</th>
+            <th>Альбом</th>
+            <th>Рік</th>
+            <th>Дії</th>
+        </tr>
+        {% for track in tracks %}
+        <tr>
+            <td>{{ track[0] }}</td>
+            <td>{{ track[1] }}</td>
+            <td>{{ track[2] }}</td>
+            <td>{{ track[3] }}</td>
+            <td>{{ track[4] }}</td>
+            <td>
+                <a href="/edit/{{ track[0] }}">Редагувати</a> |
+                <a href="/delete/{{ track[0] }}">Видалити</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
